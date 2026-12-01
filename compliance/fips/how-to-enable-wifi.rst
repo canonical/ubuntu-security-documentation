@@ -19,3 +19,30 @@ minimum salt length of 16 characters.
 This means that for WPA2 networks, the SSID must be at least 16 characters
 long, and the password must be at least 8 characters long (which aligns with
 WPA2 specifications).
+
+Troubleshooting connection failures
+===================================
+
+The length requirements above apply to WPA2-Personal networks that use a
+pre-shared key (PSK). WPA2-Enterprise (802.1X/EAP) and WPA3 use different
+authentication methods, so these PSK length checks do not diagnose those
+connection types.
+
+If the SSID and password meet the stated length requirements but the
+connection still fails, the length checks alone do not identify the cause.
+For example, an ASCII SSID of 19 characters and a 14-character password both
+exceed the thresholds above. Check the network security type and review the
+NetworkManager logs:
+
+.. code-block:: console
+
+   nmcli --fields IN-USE,SSID,SECURITY device wifi list
+   sudo journalctl -b -u NetworkManager --no-pager
+
+If the SSID contains non-ASCII characters, its displayed character count may
+differ from the number of bytes used as the SSID value. The SSID is the salt
+input for the WPA2-Personal key derivation, so its encoded length is relevant.
+
+A VPN failing to start after switching to a wired connection is a separate
+issue from Wi-Fi association. In that case, investigate the VPN client and
+its service logs independently.
