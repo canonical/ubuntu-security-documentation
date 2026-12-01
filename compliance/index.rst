@@ -11,6 +11,13 @@ cryptographic modules, and automated system hardening for CIS Benchmarks and
 `DISA STIG <https://www.cyber.mil/stigs/>`_. You can deploy it on-premise or in
 the public cloud. 
 
+Ubuntu Pro is also available for IoT and edge deployments through Ubuntu Pro
+for Devices. It provides security maintenance, fleet management with
+Landscape, and compliance and hardening tools, including FIPS 140-certified
+cryptographic modules and CIS and DISA-STIG profiles. See the
+`Ubuntu Pro for Devices <https://ubuntu.com/pro/devices>`_ page for more
+information.
+
 Ubuntu Security Guide
 =====================
 
