@@ -67,7 +67,7 @@ a documentation preview.
 Commit sign-off
 ---------------
 
-This project uses the Developer Certificate of Origin (DCO) 1.1_.
+This project uses the Developer Certificate of Origin (DCO) 1.1 standard_.
 Sign off each commit with the --signoff option. The sign-off certifies that
 you have the right to submit the contribution under the project's terms.
 
@@ -81,5 +81,5 @@ Attribution-Share Alike 3.0 Unported License_.
 .. _README: https://github.com/canonical/ubuntu-security-documentation#community-and-support
 .. _Ubuntu Code of Conduct: https://ubuntu.com/community/ethos/code-of-conduct
 .. _Ubuntu Security documentation repository: https://github.com/canonical/ubuntu-security-documentation
-.. _DCO) 1.1: https://developercertificate.org/
+.. _DCO 1.1 standard: https://developercertificate.org/
 .. _License: https://creativecommons.org/licenses/by-sa/3.0/
