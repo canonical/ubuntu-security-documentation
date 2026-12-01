@@ -3,6 +3,10 @@ UEFI Secure Boot
 
 .. tab-set::
 
+   .. tab-item:: Ubuntu 26.04 LTS (Resolute Raccoon)
+
+       amd64, kernel signature enforcement
+
    .. tab-item:: Ubuntu 25.04 (Plucky Puffin)
 
        amd64, kernel signature enforcement
