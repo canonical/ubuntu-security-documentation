@@ -49,6 +49,7 @@ In this documentation
 Project and community
 =====================
 
+* `How to contribute <https://documentation.ubuntu.com/security/contributing/>`_
 * `Ubuntu security updates mailing list <https://lists.ubuntu.com/mailman/listinfo/ubuntu-hardened>`_
 * `Security announcements mailing list <https://lists.ubuntu.com/mailman/listinfo/ubuntu-security-announce>`_
 
@@ -61,3 +62,4 @@ Project and community
    security-features/index
    compliance/index
    common-mistakes/index
+   contributing
