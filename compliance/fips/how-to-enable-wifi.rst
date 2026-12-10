@@ -7,6 +7,15 @@ requirements. Wi-Fi uses encryption. On
 Ubuntu, the ``wpa_supplicant`` package handles this, linking against the system
 OpenSSL library.
 
+FIPS mode is a system-wide configuration, not a setting that can be enabled or
+disabled for an individual Wi-Fi network. Ubuntu's FIPS documentation does not
+describe a Wi-Fi-only exception. Changing the cryptographic provider used by
+``wpa_supplicant`` or bypassing the validated cryptographic module can move
+cryptographic operations outside its approved configuration. Do not use such
+workarounds when FIPS compliance is required. If a network cannot meet the
+requirements below, ask the network administrator for compatible settings or
+use another network connection.
+
 When operating in FIPS mode, you can only use FIPS-approved algorithms.
 Specifically, the WPA2 security protocol for Wi-Fi networks (specified in IEEE
 802.11i-2004) requires Pre-Shared Key (PSK) networks to compute a shared
