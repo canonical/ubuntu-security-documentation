@@ -384,7 +384,7 @@
            - kernel
            - kernel
          * - :ref:`Kernel protections`
-           - :ref:`Kernel Address Space Layout Randomisation`
+           - :ref:`Kernel Address Space Layout Randomization`
            - kernel (i386, amd64, arm64, and s390 only)
            - kernel (i386, amd64, arm64, and s390 only)
            - kernel (i386, amd64, arm64, and s390 only)
@@ -723,7 +723,7 @@
            - kernel
            - kernel
          * - :ref:`Kernel protections`
-           - :ref:`Kernel Address Space Layout Randomisation`
+           - :ref:`Kernel Address Space Layout Randomization`
            - kernel (i386 and amd64 only)
            - kernel (i386, amd64, and arm64 only)
            - kernel (i386, amd64, arm64, and s390 only)

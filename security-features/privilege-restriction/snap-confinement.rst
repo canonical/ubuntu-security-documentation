@@ -180,7 +180,7 @@ Like AppArmor profiles, you can extend these filters through the use of snap
 interfaces. Snapd regenerates the Seccomp filters for a snap whenever you
 connect or disconnect an interface.
 
-See :ref:`seccomp-filtering` for more details.
+See :ref:`Seccomp filtering` for more details.
 
 Device access control
 ---------------------
