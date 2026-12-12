@@ -113,7 +113,7 @@ kernel.kptr_restrict
 ^^^^^^^^^^^^^^^^^^^^
 
 The ability to know in-use kernel addresses can help defeat :ref:`kASLR <Kernel
-Address Space Layout Randomisation>` protections. This parameter can restrict
+Address Space Layout Randomization>` protections. This parameter can restrict
 users' access to logs containing kernel addresses, as documented :ref:`here
 <Kernel Address Display Restriction>`.
 
@@ -138,7 +138,7 @@ kernel.randomize_va_space
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
 This parameter controls :ref:`kASLR <Kernel Address Space Layout
-Randomisation>`, a feature that can reduce the risk of exploiting code execution
+Randomization>`, a feature that can reduce the risk of exploiting code execution
 and memory access kernel vulnerabilities.
 
 Ubuntu recommends setting this parameter to ``2``, which enable randomization of
@@ -151,7 +151,7 @@ The powerful `ptrace
 <https://manpages.ubuntu.com/manpages/resolute/man2/ptrace.2.html>`_ system call
 can be used to inspect and manage a running process. This parameter can restrict
 which processes can use ``ptrace`` on a running process and is documented
-:doc:`here <../security-features/process-memory/ptrace-scope>`.
+:ref:`here <ptrace scope>`.
 
 Ubuntu recommends not setting this parameter to ``0``, which would disable the
 protections provided by this feature.
